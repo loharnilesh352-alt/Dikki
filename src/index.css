@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-dark text-white font-sans overflow-x-hidden;
+  }
+}
+
+@layer components {
+  .glass-nav {
+    @apply fixed top-4 left-1/2 -translate-x-1/2 w-[90%] max-w-5xl z-50 rounded-2xl border border-white/10 bg-black/50 backdrop-blur-md shadow-lg transition-all duration-300;
+  }
+
+  .glass-card {
+    @apply bg-white/5 border border-white/10 backdrop-blur-sm rounded-xl p-6 transition-all duration-300 hover:border-primary/50 hover:bg-white/10;
+  }
+
+  .section {
+    @apply min-h-screen container mx-auto px-4 py-20 flex flex-col justify-center;
+  }
+}
