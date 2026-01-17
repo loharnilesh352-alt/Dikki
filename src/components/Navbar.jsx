@@ -15,17 +15,17 @@ const Navbar = () => {
     }, []);
 
     const links = [
-        { name: 'Home', href: '#home' },
-        { name: 'About', href: '#about' },
-        { name: 'Projects', href: '#projects' },
-        { name: 'Skills', href: '#skills' },
-        { name: 'Contact', href: '#contact' },
+        { name: 'Home', href: '/home' },
+        { name: 'About', href: '/about' },
+        { name: 'Projects', href: '/projects' },
+        { name: 'Skills', href: '/skills' },
+        { name: 'Contact', href: '/contact' },
     ];
 
     return (
         <nav className={`glass-nav ${scrolled ? 'py-2' : 'py-4'}`}>
             <div className="flex items-center justify-between px-6 py-2">
-                <a href="#" className="text-2xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+                <a href="/home" className="text-2xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
                     Dikshika
                 </a>
 
